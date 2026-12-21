@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samery-base64"
+version = "0.1.0"
+description = "Local Base64 encoding and decoding for text and binary data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["base64", "encoder", "decoder", "cli", "unicode"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+
+[project.urls]
+Repository = "https://github.com/omidalighadr/samery-base64"
+Issues = "https://github.com/omidalighadr/samery-base64/issues"
+
+[project.scripts]
+samery-base64 = "samery_base64.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
